@@ -14,7 +14,6 @@
 
 ### 🚀 About Me
 
-- 💡 **Core Focus:** Building performant, responsive React web applications and scalable Node.js backend services.
 - 💼 **Status:** Open for **Full Stack / Frontend / Backend Developer opportunities**.
 - ⚡ **Fun fact:** I can write, deploy, and debug clean code even during full blackouts!
 - 🎯 **Current Goal:** Expanding my software engineering skills by learning new languages and technologies, while keeping my main focus on modern web ecosystems.
